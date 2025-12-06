@@ -170,5 +170,5 @@ fn main() {
         .open(original_theme_path)
         .expect("failed to open original theme for write")
         .set_modified(SystemTime::now())
-        .expect("failed to update original theme modfiied time");
+        .expect("failed to update original theme modified time");
 }
